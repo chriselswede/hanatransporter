@@ -26,5 +26,3 @@ ANY USAGE OF HANATRANSPORTER ASSUMES THAT YOU HAVE UNDERSTOOD AND AGREED THAT:
 * The .pdf file hanatransporter.pdf
 * All output from executing    `python hanatransporter.py --help`  
 9. HANATransporter is not providing any recommendations, all flags shown in the documentation (see point 6.) are only examples
-
-   For recommendations see SAP HANA Administration Workshops or other documentation, like e.g. SAP Note [2400024](https://launchpad.support.sap.com/#/notes/=2400024)
